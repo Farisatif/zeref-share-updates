@@ -1,10 +1,10 @@
 {
-  "build": 398,
+  "build": 399,
   "directApk": true,
   "minBuild": 0,
   "notes": "",
-  "sha256": "b9bcac0a2f6219db9865e991f9a1c3e152edf890be3be1c6980d4835ad046a2f",
-  "size": 34904912,
+  "sha256": "2d536149e30dd8e097136271bb9ab7eba22a6295cc92dae14ab5198dc0f23848",
+  "size": 34904908,
   "url": "https://raw.githubusercontent.com/Farisatif/zeref-share-updates/refs/heads/main/app-arm64-v8a-release.apk",
-  "version": "3.3.271"
+  "version": "3.3.272"
 }
